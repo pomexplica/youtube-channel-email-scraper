@@ -55,13 +55,13 @@ For each channel:
   "viewCount": 5740253811,
   "country": "Brazil",
   "joinedDate": "2006-07-24",
-  "description": "Aqui é Manual do Mundo! [...] - PATROCÍNIOS e PARCERIAS: comercial@manualdomundo.com.br [...]",
+  "description": "Aqui é Manual do Mundo! [...] - PATROCÍNIOS e PARCERIAS: contato@example.com [...]",
   "links": [
     {"title": "Instagram MM", "url": "http://instagram.com/manualdomundo"},
     {"title": "Tik Tok MM", "url": "https://www.tiktok.com/@manualdomundo"}
   ],
-  "emails": ["contato@manualdomundo.com.br", "comercial@manualdomundo.com.br", "comunicacao@manualdomundo.com.br"],
-  "emailSources": {"contato@manualdomundo.com.br": "description", "comercial@manualdomundo.com.br": "description", "comunicacao@manualdomundo.com.br": "description"},
+  "emails": ["contato@manualdomundo.com.br", "contato@example.com", "comunicacao@manualdomundo.com.br"],
+  "emailSources": {"contato@manualdomundo.com.br": "description", "contato@example.com": "description", "comunicacao@manualdomundo.com.br": "description"},
   "hasHiddenBusinessEmail": true,
   "isVerified": true,
   "isOfficialArtistChannel": false,
