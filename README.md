@@ -101,7 +101,7 @@ No start fee. 1,000 channels cost $1 on the free plan, plus $0.004 for each e-ma
 
 **Can I give video links?** Yes. Each video link is replaced by its channel. If several lines point to the same channel, it is delivered (and charged) once.
 
-**Is it legal?** The Actor reads only public channel pages. You are responsible for how you use the data, including e-mail rules in your country (GDPR, CAN-SPAM, LGPD).
+**Is it legal?** Web scraping is legal if you are extracting publicly available data. The Actor reads only public channel pages. You are responsible for how you use the data.
 
 ## Call it by API
 
